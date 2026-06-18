@@ -158,4 +158,6 @@ async def chat_endpoint(
             execution_time_ms=explainability_data.execution_time_ms
         )
     except Exception as e:
+        import traceback
+        traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))
