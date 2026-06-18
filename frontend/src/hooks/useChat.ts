@@ -21,7 +21,7 @@ export function useChat() {
 
     try {
       const t0 = performance.now();
-      const response = await axios.post('/api/chat', { 
+      const response = await axios.post('https://chatbot-backend-mcoc.onrender.com/api/chat', { 
         question: content,
         session_id: sessionId
       });
